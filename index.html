@@ -132,20 +132,20 @@ footer{color:var(--ink-soft);font-size:.9rem;padding:0 0 40px}
     <div class="hero">
       <div class="intro">
         <h1>Mostafa Mohamed Nour Eldin</h1>
-        <p>Software tester and front-end developer. I test web apps and APIs by hand and with Playwright, and build responsive websites.</p>
+        <p>Software tester and front-end developer. I test web apps and APIs by hand and with automation (Playwright, Postman and Newman), and build responsive websites.</p>
         <div class="actions">
           <a class="btn solid" href="#projects">See my projects</a>
           <a class="btn ghost" href="cv.pdf" download>Download CV</a>
         </div>
       </div>
 
-      <div class="run" role="img" aria-label="Summary: 32 test cases across 3 testing projects, 9 bugs reported, 3 websites built">
+      <div class="run" role="img" aria-label="Summary: 32 test cases across 4 testing projects, 9 bugs reported, 3 websites built">
         <p class="cmd">$ run portfolio-tests</p>
         <ol>
           <li><span class="ok">✓</span>builds responsive websites (HTML, CSS, JS, React)</li>
           <li><span class="ok">✓</span>automates UI tests with Playwright and CI</li>
           <li><span class="ok">✓</span>writes and runs manual test cases</li>
-          <li><span class="ok">✓</span>tests REST APIs in Postman</li>
+          <li><span class="ok">✓</span>automates API tests with Postman, Newman and CI</li>
           <li><span class="ok">✓</span>reports bugs with steps and evidence</li>
           <li><span class="x">✗</span>stops at "it works on my machine"</li>
         </ol>
@@ -155,7 +155,7 @@ footer{color:var(--ink-soft);font-size:.9rem;padding:0 0 40px}
 
     <section id="projects" aria-labelledby="projects-h">
       <h2 id="projects-h">Projects</h2>
-      <p class="lead">Three testing projects and three websites. Most link to the code, the live site or the full report.</p>
+      <p class="lead">Four testing projects and three websites. Most link to the code, the live site or the full report.</p>
 
       <article class="project">
         <div>
@@ -170,6 +170,22 @@ footer{color:var(--ink-soft);font-size:.9rem;padding:0 0 40px}
           </ul>
           <p class="stack">Playwright, JavaScript, Page Object Model, GitHub Actions</p>
           <div class="links"><a href="https://github.com/safy3dl/saucedemo-playwright">View code on GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Restful Booker API automation</h3>
+          <p class="kind">API test automation · Postman and Newman</p>
+          <span class="result"><span class="p">15 passed</span> on every push</span>
+        </div>
+        <div>
+          <ul>
+            <li>Automated a full booking flow (create, read, update, partial update and delete) in 8 requests with 15 assertions, passing the auth token and booking ID from one request to the next.</li>
+            <li>Runs with Newman in GitHub Actions on every push and produces an HTML report. Documented 2 API findings, such as DELETE returning 201 instead of 200.</li>
+          </ul>
+          <p class="stack">Postman, Newman, JavaScript, GitHub Actions</p>
+          <div class="links"><a href="https://github.com/safy3dl/restful-booker-api-tests">View code on GitHub</a></div>
         </div>
       </article>
 
